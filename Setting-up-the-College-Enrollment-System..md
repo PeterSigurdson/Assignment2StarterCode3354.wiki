@@ -1,4 +1,5 @@
 Welcome to the Assignment2StarterCode3354 wiki!
+**Assignment 2 is due the week of March 11 to 15.**
 
 The purpose of Assignment 2 is to explore C# .Net's rich set of data structures.
 
