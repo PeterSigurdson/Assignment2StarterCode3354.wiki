@@ -1,5 +1,9 @@
-Welcome to the Assignment2StarterCode3354 wiki!
+Welcome to the Assignment 2  CSD3354 wiki!
 **Assignment 2 is due the week of March 11 to 15.**
+REQUIREMENT:
+You are to start this project by:
+1. FORKING this starter repository.
+2. Opening the code from GITHUB into your Visual Studio environment.
 
 The purpose of Assignment 2 is to explore C# .Net's rich set of data structures.
 
